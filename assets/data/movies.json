@@ -1,0 +1,8 @@
+[
+  {"title": "The Last Signal", "genre": "Sci-Fi", "releaseDate": "2026-03-06", "rating": 7.8, "overview": "A deep-space engineer picks up a message that should not exist."},
+  {"title": "Rice Field Summer", "genre": "Drama", "releaseDate": "2026-03-20", "rating": 8.1, "overview": "Three siblings return to their family farm for one final harvest."},
+  {"title": "Night Market Heist", "genre": "Action", "releaseDate": "2026-04-03", "rating": 7.2, "overview": "A street-food vendor gets pulled into a crew planning one big job."},
+  {"title": "Paper Lanterns", "genre": "Animation", "releaseDate": "2026-04-17", "rating": 8.4, "overview": "A young girl follows a runaway lantern into a hidden city."},
+  {"title": "Quiet Hours", "genre": "Thriller", "releaseDate": "2026-05-01", "rating": 6.9, "overview": "A night-shift nurse notices patients disappearing from the records."},
+  {"title": "Second Draft", "genre": "Comedy", "releaseDate": "2026-05-15", "rating": 7.0, "overview": "A struggling writer swaps lives with the hero of his own novel."}
+]
